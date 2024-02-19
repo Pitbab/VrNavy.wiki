@@ -1,3 +1,6 @@
 # Membre de l'équipe:
-- Kevin O'Malley
-- Tom Leyrie
+## Kevin O'Malley
+### Exprérience:
+
+## Tom Leyrie
+### Exprérience:
