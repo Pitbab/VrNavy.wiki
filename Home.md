@@ -1,4 +1,4 @@
-# Membre de l'équipe:
+# Membres de l'équipe:
 ## Kevin O'Malley
 ### Exprérience:
 ### Ce que vous avez fait:
