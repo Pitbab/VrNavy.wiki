@@ -1,1 +1,3 @@
-Welcome to the VrNavy wiki!
+# Membre de l'équipe:
+- Kevin O'Malley
+- Tom Leyrie
