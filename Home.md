@@ -16,10 +16,19 @@
 ## Tom Leyrie
 ### Exprérience:
 - Plusieurs jeux réalisés avec Unity.
-- Expérimentation avec l'informatique spatial dans Unity (template de ce projet). 
+- Expérimentation avec l'informatique spatial dans Unity. 
 ### Ce que vous avez fait:
-1. Création du rig
-2. Implémentation de la library easy-slice en vr
+1. Création de la pompe
+   a. Importation du model
+   b. Création de l'interaction custom de la valve
+   c. Feedback de base
+2. Implémentation du système de wedge en bois 
+   a. Création des trous avec plusieurs sockets
+   b. Création de wedge pouvant être enfoncé avec le marteau 
+   c. Feedback de base
+3. Implémentation de la library easy-slice en vr (utilisation prochaine pour la découpe des planches)
+4. importation des nouveaux et vieux interactables du toolkit de unity
 ### Ce que vous allez faire:
 1. UI
 2. Coupe du bois.
+3. Feedback
