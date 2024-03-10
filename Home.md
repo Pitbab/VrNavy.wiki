@@ -10,6 +10,8 @@
 4. Système de changement de vitesse de l'eau basé sur les tâches complétées.
 5. Trou planche, wedge et "bowl" (non-complété).
 ### Ce que vous allez faire:
+1. Aider avec UI
+2. Compléter la map avec des 3d models, vfx, etc.
 
 ## Tom Leyrie
 ### Exprérience:
@@ -19,3 +21,5 @@
 1. Création du rig
 2. Implémentation de la library easy-slice en vr
 ### Ce que vous allez faire:
+1. UI
+2. Coupe du bois.
