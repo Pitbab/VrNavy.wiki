@@ -32,3 +32,9 @@
 1. UI
 2. Coupe du bois.
 3. Feedback
+1. Step 1
+2. Step 2
+3. Step 3
+    1. Step 3.1
+    2. Step 3.2
+    3. Step 3.3
