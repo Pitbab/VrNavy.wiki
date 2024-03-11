@@ -26,8 +26,9 @@
     1. Création des trous avec plusieurs sockets
     2. Création de wedge pouvant être enfoncé avec le marteau 
     3. Feedback de base
-3. Implémentation de la library easy-slice en vr (utilisation prochaine pour la découpe des planches)
-4. importation des nouveaux et vieux interactables du toolkit de unity
+3. Implémentation de la library easy-slice en vr
+4. Création de la machine de coupe
+5. importation des nouveaux et vieux interactables du toolkit de unity
 ### Ce que vous allez faire:
 1. UI
 2. Coupe du bois.
