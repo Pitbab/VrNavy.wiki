@@ -28,6 +28,8 @@
     3. Feedback de base
 3. Implémentation de la library easy-slice en vr
 4. Création de la machine de coupe
+    1. Interaction de la machine
+    2. Création d'un shader pour voir ou l'on coupe 
 5. importation des nouveaux et vieux interactables du toolkit de unity
 ### Ce que vous allez faire:
 1. UI
